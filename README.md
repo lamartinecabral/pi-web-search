@@ -19,6 +19,15 @@ Install the extension directly from GitHub using the pi CLI:
 pi install git:github.com/lamartinecabral/pi-web-search
 ```
 
+Or install from a local clone. Run these commands from the directory where you want to keep the clone:
+
+```bash
+git clone https://github.com/lamartinecabral/pi-web-search.git
+cd pi-web-search
+npm ci --omit=dev
+pi install .
+```
+
 ## Configuration
 
 Create `~/.pi/agent/web-search.config.ts` and export a default object with a `provider` property. The available provider options and selection behavior come from the [web-search client](https://github.com/lamartinecabral/web-search). To use Ollama or Tavily, set the matching API key in your environment and reference it here:
