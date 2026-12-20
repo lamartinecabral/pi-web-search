@@ -1,6 +1,6 @@
 {
   "name": "@lamartinecabral/pi-web-search",
-  "version": "2.0.0",
+  "version": "3.0.0",
   "description": "Web search and fetch tools for the pi coding agent. Uses your local Browser with puppeteer core.",
   "main": "./index.ts",
   "author": "lamartinecabral",
@@ -27,6 +27,6 @@
     "typebox": "1.3.34"
   },
   "dependencies": {
-    "@lamartinecabral/web-search": "2.0.1"
+    "@lamartinecabral/web-search": "3.0.1"
   }
 }

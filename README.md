@@ -6,10 +6,7 @@ The extension selects the first available provider in this order:
 
 1. Ollama Web Search, when an Ollama API key is configured.
 2. Tavily, when a Tavily API key is configured.
-3. Puppeteer with Brave Search, when its Chrome executable path is configured.
-4. DuckDuckGo's HTML endpoint, when no API provider or compatible browser is available.
-
-Search results include a title, URL, and snippet. The `web_fetch` tool extracts page content using [@lamartinecabral/extract-content](https://www.github.com/lamartinecabral/extract-content), which is optimized for LLM comprehension and context-window efficiency.
+3. EXA, when a EXA API key is configured.
 
 ## Installation
 
@@ -37,21 +34,10 @@ export default {
   provider: {
     ollama: { apiKey: process.env.OLLAMA_API_KEY },
     // tavily: { apiKey: process.env.TAVILY_API_KEY },
+    // exa: { apiKey: process.env.EXA_API_KEY },
   },
 };
 ```
-
-To use Puppeteer with local Chrome, configure its executable path; use `"default"` to detect the standard path for your platform (or set the `CHROME_PATH` environment variable):
-
-```ts
-export default {
-  provider: {
-    puppeteer: { chromePath: "default" },
-  },
-};
-```
-
-You can also set `chromePath` to the full path of your Chrome executable. If no provider is configured, the extension uses DuckDuckGo when it is reachable.
 
 ## Available Tools
 
